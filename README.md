@@ -7,7 +7,7 @@ This project was created as part of my JavaScript learning journey.
 👉 Play the Game:https://Likhitha-talent.github.io/rock-paper-scissor/
 
 +> 📸 Screenshot
-`screenshot.png`
+![Game Screenshot](screenshot.png)
 
 +> ⚡ Features
 - Rock, Paper, Scissor logic
